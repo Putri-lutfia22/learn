@@ -5,6 +5,7 @@ import streamlit as st
 import pandas as pd
 import pickle
 import time
+import joblib
 from PIL import Image
 
 st.title("🔧 Predictive Maintenance & RUL Prediction")
