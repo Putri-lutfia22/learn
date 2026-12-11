@@ -31,7 +31,7 @@ reduce unexpected downtime, and improve operational efficiency.
 from datetime import datetime
 
 
-st.image("gambar.jpg")
+st.image("gambar1.jpg")
 
 st.markdown("""
 ##### 👩‍💻 Developed by Putri
@@ -62,7 +62,7 @@ st.set_page_config(
 )
 import joblib
 
-model = joblib.load("model.pkl")
+model = joblib.load("rul_model_5.pkl")
 
 # Function About
 def home():
