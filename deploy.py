@@ -31,7 +31,7 @@ reduce unexpected downtime, and improve operational efficiency.
 from datetime import datetime
 
 
-st.image("gambar1.jpg")
+st.image("gambar 1.jpeg")
 
 st.markdown("""
 ##### 👩‍💻 Developed by Putri
