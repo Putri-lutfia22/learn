@@ -7,7 +7,7 @@ st.set_page_config(
     layout="wide"
 )
 # load the trained model
-# model = joblib.load("rul_model_5.pkl")
+model = joblib.load("rul_model_5.pkl")
 
 menu = st.sidebar.selectbox(
     "Navigation",
