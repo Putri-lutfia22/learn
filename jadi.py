@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-import joblib==1.4.2
+import joblib
 
 from deploy import Dust, Dust_feed, Time, about
 
