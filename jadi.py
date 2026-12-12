@@ -1,6 +1,8 @@
 import streamlit as st
 import pandas as pd
-import joblib
+# import joblib
+
+
 
 from deploy import Dust, Dust_feed, Time, about
 
@@ -10,7 +12,7 @@ st.set_page_config(
     layout="wide"
 )
 # load the trained model
-model = joblib.load("rul_model_5.pkl")
+# model = joblib.load("rul_model_5.pkl")
 
 menu = st.sidebar.selectbox(
     "Navigation",
